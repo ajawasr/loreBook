@@ -66,7 +66,26 @@ h1,h2,h3{font-family:var(--display);text-wrap:balance}
 </style>
   <div class="phone">
     <div class="screen">
-      <div class="status"><span class="num">21:47</span><span class="batt"><span class="num">23%</span><span class="cell"><i></i></span></span></div>
+
+<svg class="night" viewBox="0 0 360 740" preserveAspectRatio="none" aria-hidden="true">
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#302954"/><stop offset=".45" stop-color="#996192"/><stop offset=".68" stop-color="#ffac99"/><stop offset="1" stop-color="#513765"/></linearGradient>
+  <pattern id="stars" width="137" height="149" patternUnits="userSpaceOnUse" fill="white"><circle cx="18" cy="45" r="1"/><circle cx="85" cy="106" r=".7"/><circle cx="108" cy="22" r="1.3"/></pattern>
+  <pattern id="town" width="54" height="42" patternUnits="userSpaceOnUse"><path fill="#483657" d="M0 42V12H19V23H24V3H47V31H54V42"/><path stroke="#ffca99" stroke-width="3" d="M4 19h4m3 7h4m13-15h4m5 0h5m-6 9h4M6 34h5"/></pattern>
+ </defs>
+ <path fill="url(#sky)" d="M0 0H360V740H0z"/>
+ <path class="spark" fill="url(#stars)" d="M0 0H360V460H0z"/>
+ <path fill="#ffe9cd" d="M300 61a21 21 0 1024 26 24 24 0 01-24-26"/>
+ <path fill="#79507b" d="M0 457L69 409 108 427 130 423 196 466 270 436 289 440 360 398V552H0"/>
+ <path fill="#59416c" d="M0 451L122 490 222 451 247 455 360 425V540H0"/>
+ <rect y="504" width="360" height="42" fill="url(#town)"/>
+ <path fill="#302844" d="M0 545H360V740H0z"/>
+ <g stroke="#392f50" stroke-width="4" fill="#ffefd3"><path d="M40 545V388M320 545V388"/><rect x="19" y="370" width="42" height="20" rx="4"/><rect x="299" y="370" width="42" height="20" rx="4"/></g>
+ <path fill="#fff4ce" opacity=".14" d="M19 382H61L320 560H40ZM299 382H341L320 560H40Z"/>
+ <g fill="none" stroke="#f8ccd8" opacity=".5" stroke-width="2"><path d="M0 561H360M180 561V740M50 561L-50 740M310 561L410 740M0 652H360"/><ellipse cx="180" cy="652" rx="90" ry="38"/></g>
+</svg>
+<a class="handle" href="#home" aria-label="Go home"></a>
+<div class="status"><span class="num">21:47</span><span class="batt"><svg width="17" height="12" aria-hidden="true"><path stroke="currentColor" stroke-width="3" d="M2 12V9M6 12V6M10 12V3M14 12V0"/></svg><span class="num">23%</span><span class="cell"><i></i></span></span></div>
 
 <style>
 #v-lock{display:flex;flex-direction:column;align-items:center;padding:64px 18px 22px;margin-top:0;background:linear-gradient(170deg,#f8c9d8 0%,#fbdfe2 55%,#fdeee2 100%);position:relative;overflow:hidden;animation:none}
@@ -82,20 +101,16 @@ h1,h2,h3{font-family:var(--display);text-wrap:balance}
 .unlock{margin-top:auto;position:relative;font-family:var(--display);font-weight:700;background:var(--ink);color:#fff;padding:11px 22px;border-radius:99px;animation:nudge 2.4s ease-in-out infinite}
 @keyframes nudge{0%,100%{transform:none}50%{transform:translateY(-5px)}}
 </style>
-      <a class="view" id="v-lock" href="#home" aria-label="Unlock Ao's phone">
-        <svg class="lines" viewBox="0 0 358 700" preserveAspectRatio="none" aria-hidden="true">
-          <g fill="none" stroke="#fff" stroke-width="3" opacity=".55"><path d="M-10 470H370"/><circle cx="179" cy="470" r="78"/><path d="M28 -10V710M330 -10V710"/></g>
-          <text x="318" y="690" text-anchor="end" font-family="Zen Maru Gothic,sans-serif" font-weight="900" font-size="230" fill="#fff" opacity=".4">26</text>
-        </svg>
+      <section class="view" id="v-lock" aria-label="Unlock Ao's phone">
+
         <p class="date">Friday, March 27</p>
         <p class="clock num">21:47</p>
         <div class="notes-stack">
-          <div class="notif"><span class="ic" style="background:#5fb37f"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M4 5h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4V7a2 2 0 0 1 2-2z"/></svg></span><b>Maki <span>16 min ago</span></b><span>it was ONE foul. the other two weren't even yours. go home</span></div>
-          <div class="notif"><span class="ic" style="background:#5fb37f"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M4 5h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4V7a2 2 0 0 1 2-2z"/></svg></span><b>Maki <span>18 min ago</span></b><span>are you still out there sliding around in the dark</span></div>
-          <div class="notif"><span class="ic" style="background:#5fb37f"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M4 5h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4V7a2 2 0 0 1 2-2z"/></svg></span><b>Seri <span>25 min ago</span></b><span>door's unlocked. umi saved you dinner</span></div>
+          <a class="notif" href="#chat-maki"><span class="ic" style="background:#5fb37f"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M4 5h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4V7a2 2 0 0 1 2-2z"/></svg></span><b>Maki <span>16 min ago</span></b><span>it was ONE foul. the other two weren't even yours. go home</span></a>
+          <a class="notif" href="#chat-maki"><span class="ic" style="background:#5fb37f"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M4 5h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4V7a2 2 0 0 1 2-2z"/></svg></span><b>Maki <span>18 min ago</span></b><span>are you still out there sliding around in the dark</span></a>
+          <a class="notif" href="#chat-seri"><span class="ic" style="background:#5fb37f"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M4 5h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4V7a2 2 0 0 1 2-2z"/></svg></span><b>Seri <span>25 min ago</span></b><span>door's unlocked. umi saved you dinner</span></a>
         </div>
-        <span class="unlock">Tap to unlock</span>
-      </a>
+        <a href="#home" class="unlock">Swipe up or tap to unlock</a></section>
 
 <style>
 #v-home{background:linear-gradient(170deg,#fbe3ea,#fff4ee);display:flex;flex-direction:column;margin-top:0;padding-top:50px}
@@ -117,15 +132,15 @@ h1,h2,h3{font-family:var(--display);text-wrap:balance}
           <p>15 · Fullback · right foot · Kobe</p>
         </div>
         <nav class="apps" aria-label="Apps">
-          <a class="app" href="#messages"><span class="ic" style="background:#5fb37f"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M4 5h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4V7a2 2 0 0 1 2-2z"/></svg></span><span class="badge">2</span>Messages</a>
-          <a class="app" href="#contacts"><span class="ic" style="background:#8f8aa8"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21a8.5 8.5 0 0 1 17 0z"/></svg></span>Contacts</a>
+
+
           <a class="app" href="#notes"><span class="ic" style="background:#e9b949"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 7h12M6 12h12M6 17h7"/></svg></span>Notes</a>
           <a class="app" href="#health"><span class="ic" style="background:#e8708f"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-8-5.2-8-11a4.6 4.6 0 0 1 8-3 4.6 4.6 0 0 1 8 3c0 5.800-8 11-8 11z"/></svg></span>Health</a>
-          <a class="app" href="#photos"><span class="ic" style="background:#6aa6d6"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm3 11h12l-4-6-3 4-2-2.500z"/><circle cx="8" cy="8.500" r="1.700" fill="#6aa6d6" stroke="#fff" stroke-width="1.400"/></svg></span>Photos</a>
+
           <a class="app" href="#reminders"><span class="ic" style="background:#e39a4b"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.500l4.500 4.500L19 7"/></svg></span>Reminders</a>
           <a class="app" href="#screentime"><span class="ic" style="background:#7a6fb8"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="12" width="4" height="8" rx="1"/><rect x="10" y="6" width="4" height="14" rx="1"/><rect x="16" y="9" width="4" height="11" rx="1"/></svg></span>Screen Time</a>
         </nav>
-        <a class="dock" href="#lock">Lock phone</a>
+        <nav class="dock" aria-label="Dock"><a class="app" href="#messages"><span class="ic" style="background:#5fb37f"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M4 5h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4V7a2 2 0 0 1 2-2z"/></svg></span><span class="badge">2</span>Messages</a><a class="app" href="#contacts"><span class="ic" style="background:#8f8aa8"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21a8.5 8.5 0 0 1 17 0z"/></svg></span>Contacts</a><a class="app" href="#photos"><span class="ic" style="background:#6aa6d6"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm3 11h12l-4-6-3 4-2-2.500z"/><circle cx="8" cy="8.500" r="1.700" fill="#6aa6d6" stroke="#fff" stroke-width="1.400"/></svg></span>Photos</a><a class="app" href="#lock"><span class="ic" style="background:#544762"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 018 0v3M12 14v3"/></svg></span>Lock</a></nav>
       </section>
 
 <style>
@@ -494,10 +509,95 @@ h1,h2,h3{font-family:var(--display);text-wrap:balance}
   </div>
 </main>
 
+<style>
+body{background:radial-gradient(ellipse at 65% 30%,#fff1df,transparent 55%),linear-gradient(125deg,#f9e2ea,#c3b6d7)}
+.stage{grid-template-columns:minmax(0,300px) 380px;padding-block:12px}
+.phone{height:clamp(600px,calc(100dvh - 26px),790px);padding:9px;box-shadow:inset 0 0 0 2px #938795,inset 0 0 0 4px #39343d,0 32px 64px -22px #39244788}
+.screen .status{position:absolute;pointer-events:none;padding-inline:29px}
+.status:after{content:"";position:absolute;left:50%;transform:translateX(-50%);width:94px;height:25px;border-radius:20px;background:radial-gradient(circle at 85% 50%,#33344c 2px,#101017 4px,#09090e 6px)}
+.night{position:absolute;width:100%;height:100%;display:none}
+.screen:has(:is(#v-home,#v-lock):not([hidden])) :is(.night,.status,.handle){display:flex;color:white}
+.status .cell{border-color:currentColor}
+.screen #v-home,.screen #v-lock{background:transparent;position:relative;color:white}
+.screen:has(#v-lock:not([hidden])) .status>.num{visibility:hidden}
+.screen #v-lock{padding-top:52px;overflow:auto}
+#v-lock .clock{font-weight:700;font-size:clamp(66px,11dvh,92px)}
+.screen .notif,.screen .widget,.screen .dock{background:#fff8fcdd;color:var(--ink);backdrop-filter:blur(18px);border:1px solid #ffffff80;box-shadow:0 6px 22px #22113c24}
+.screen .unlock{background:none;padding-bottom:12px;text-shadow:0 1px 6px #23172d;font-size:13px}
+.screen #v-home{padding:74px 0 0}
+.screen .widget{margin-right:88px}
+.screen .apps,.screen .dock{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+.screen .apps{padding:26px 12px;text-shadow:0 1px 4px #25122d}
+.screen .dock{margin:auto 9px 32px;padding:12px 2px 8px;border-radius:28px}
+.screen .app{font-size:11px;font-weight:700;gap:4px}
+.app .ic{background-image:linear-gradient(#ffffff38,#00000012)!important;box-shadow:inset 0 1px 2px #ffffff66,0 4px 10px #25153130}
+.app:active .ic,.notif:active{transform:scale(.92)}
+.screen .handle{position:absolute;bottom:0;left:30%;width:40%;height:26px;z-index:5;touch-action:none}
+.handle:after{content:"";position:absolute;bottom:9px;left:10%;width:80%;height:5px;border-radius:10px;background:currentColor;box-shadow:0 0 3px #ffffff70}
+
+.screen .view{scrollbar-width:none;overscroll-behavior:contain;padding-bottom:30px}
+.screen #v-lock{touch-action:pan-x}
+.spark{animation:twinkle 4s infinite alternate}
+@keyframes twinkle{from{opacity:.35}to{opacity:1}}
+@keyframes rise{from{opacity:.2;transform:scale(.92)}}
+@media(max-width:760px){.stage{display:flex;flex-direction:column-reverse;padding:10px}.intro{padding:20px}.phone{flex:none}}
+@media(max-width:420px){.stage{padding:0}.phone{width:100%;height:100dvh;border-radius:0;padding:0}.screen{border-radius:0}.app .ic{width:52px;height:52px}}
+@media(max-height:650px){.screen #v-home,.screen #v-lock{padding-top:42px}.screen .widget{padding:8px 12px;margin-right:70px}.screen .notif{padding:6px 10px;font-size:12px}#v-lock .clock{margin-bottom:8px}.screen #v-lock{touch-action:auto}}
+</style>
 <script>
 (function(){
   var views=[].slice.call(document.querySelectorAll('.view'));
+
+  const screenEl=document.querySelector('.screen');
+  const lock=document.querySelector('#v-lock');
+  const started=Date.now();
+  function tick(){
+    const minutes=Math.floor((Date.now()-started)/60000);
+    const story=new Date(Date.UTC(2026,2,27,21,47+minutes));
+    document.querySelectorAll('.clock,.status>.num').forEach(n=>n.textContent=story.toISOString().slice(11,16));
+    lock.querySelector('.date').textContent=story.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',timeZone:'UTC'});
+    lock.querySelectorAll('.notif b span').forEach(n=>{
+      n.dataset.age ||= parseInt(n.textContent);
+      n.textContent=(Number(n.dataset.age)+minutes)+' min ago';
+    });
+  }
+  tick();
+  setInterval(tick,10000);
+  let start;
+  screenEl.addEventListener('touchstart',e=>{
+    start=e.touches.length===1 ? e.touches[0] : null;
+  },{passive:true});
+  screenEl.addEventListener('touchend',e=>{
+    if(!start)return;
+    const end=e.changedTouches[0],dy=start.clientY-end.clientY,dx=end.clientX-start.clientX;
+    const rect=screenEl.getBoundingClientRect();
+    if(dy>45 && dy>Math.abs(dx) && (!lock.hidden || start.clientY>rect.bottom-32)){
+      if(e.cancelable)e.preventDefault();
+      location.hash='home';
+    }else if(dx>65 && dx>Math.abs(dy) && start.clientX<rect.left+34){
+      const back=screenEl.querySelector('.view:not([hidden]) .back');
+      if(back)back.click();
+    }
+    start=null;
+  });
+  lock.addEventListener('click',e=>{if(!e.target.closest('a'))location.hash='home'});
+  document.addEventListener('keydown',e=>{
+    if(e.key==='Escape'){
+      const back=screenEl.querySelector('.view:not([hidden]) .back');
+      if(back)back.click();
+      else location.hash='lock';
+    }
+  });
   function show(name){
+    if(name==='chat-maki'||name==='chat-seri'){
+      document.querySelectorAll('.notif[href="#'+name+'"],.row[href="#'+name+'"] .dot').forEach(n=>n.remove());
+      const badge=document.querySelector('.app[href="#messages"] .badge');
+      const count=document.querySelectorAll('#v-messages .dot').length;
+      if(badge) {
+        if(count)badge.textContent=count;
+        else badge.remove();
+      }
+    }
     var el=document.getElementById('v-'+name)||document.getElementById('v-lock');
     views.forEach(function(v){v.hidden=v!==el});
     el.scrollTop=0;
